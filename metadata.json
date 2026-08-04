@@ -1,0 +1,6 @@
+{
+  "name": "UCAN Academic Dashboard",
+  "description": "Painel de controlo académico inteligente e completo para estudantes da Universidade Católica de Angola (UCAN).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
