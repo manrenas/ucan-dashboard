@@ -71,6 +71,11 @@ export const AboutPage: React.FC = () => {
           </div>
 
           <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 space-y-1">
+            <span className="font-bold text-slate-800 dark:text-slate-200 block">Desenvolvedor:</span>
+            <span className="text-slate-600 dark:text-slate-400">Renato Rocha</span>
+          </div>
+
+          <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 space-y-1">
             <span className="font-bold text-slate-800 dark:text-slate-200 block">Curso:</span>
             <span className="text-slate-600 dark:text-slate-400">Licenciatura em Engenharia Informática</span>
           </div>
