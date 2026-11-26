@@ -40,7 +40,7 @@ const MainAppContent: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col lg:flex-row font-sans transition-colors duration-200">
+    <div className="min-h-screen bg-[var(--paper)] text-[var(--ink)] flex flex-col lg:flex-row transition-colors duration-200">
       {/* Sidebar */}
       <Sidebar
         onOpenExportModal={() => setIsExportModalOpen(true)}
@@ -52,7 +52,7 @@ const MainAppContent: React.FC = () => {
       {isMobileSidebarOpen && (
         <div
           onClick={() => setIsMobileSidebarOpen(false)}
-          className="fixed inset-0 bg-slate-900/50 backdrop-blur-xs z-30 lg:hidden"
+          className="fixed inset-0 bg-black/35 backdrop-blur-[2px] z-30 lg:hidden"
         />
       )}
 
@@ -60,7 +60,7 @@ const MainAppContent: React.FC = () => {
       <div className="flex-1 flex flex-col min-w-0">
         <Header onToggleMobileSidebar={() => setIsMobileSidebarOpen(!isMobileSidebarOpen)} />
 
-        <main className="flex-1 p-4 sm:p-6 lg:p-8 max-w-7xl w-full mx-auto">
+        <main className="flex-1 p-5 sm:p-8 lg:p-10 max-w-[1480px] w-full mx-auto">
           {activeTab === 'dashboard' && <DashboardPage onEditSubject={handleOpenEditSubject} />}
           {activeTab === 'anos-lectivos' && <AcademicYearsPage onEditSubject={handleOpenEditSubject} />}
           {activeTab === 'gestao-curricular' && <CurriculumPage />}
